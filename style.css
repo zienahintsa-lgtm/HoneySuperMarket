@@ -1,0 +1,640 @@
+/* =========================================================
+   AHAT HONEY SUPER MARKET - MAIN STYLESHEET
+   No JavaScript used in this website.
+   ========================================================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary:#5f223b;
+   --secondary:#225f53;
+  --honey: #d99a1a;
+  --honey-dark: #b77d0b;
+  --dark: #2f2412;
+  --cream: #fffaf0;
+  --white: #ffffff;
+  --muted: #6b5b45;
+  --border: #eadfce;
+  --shadow: 0 10px 30px rgba(47, 36, 18, 0.08);
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+  background: var(--cream);
+  color: var(--dark);
+  line-height: 1.7;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+.image{
+image-resolution: var(--honey);
+
+    width: 600px;
+    height: 600px;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+
+.container {
+  width: min(1120px, 92%);
+  margin: 0 auto;
+}
+
+/* ---------- Top Bar ---------- */
+
+
+/* ---------- Header ---------- */
+.site-header {
+  background: rgba(32, 182, 69, 0.96);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  backdrop-filter: blur(8px);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 14px 0;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-icon {
+    display: flex;
+  font-size: 2rem;
+   border-radius: 50%;
+  width: 70px;
+}
+
+.logo-text {
+  font-weight: 800;
+  font-size: 1.25rem;
+  line-height: 1.1;
+  display: flex;
+  flex-direction: column;
+}
+
+.logo-text small {
+  font-weight: 600;
+  font-size: 0.75rem;
+ color: var(--white);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.main-nav ul {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.main-nav a {
+  display: block;
+  padding: 10px 14px;
+  border-radius: 999px;
+  font-weight: 600;
+  color: var(--muted);
+ background-color: #e3f02a;
+}
+
+.main-nav a:hover{
+  background: #72d58e;
+  color: white;
+ 
+
+}
+.main-nav a.active {
+  background: #f2f1ee;
+  color: var(--honey-dark);
+
+text-decoration: underline;
+}
+
+/* ---------- Hero ---------- */
+.hero {
+  min-height: 560px;
+  display: flex;
+  align-items: center;
+  background:
+    linear-gradient(90deg, rgba(47, 36, 18, 0.82), rgba(47, 36, 18, 0.38)),
+    url("images/traditional-hieve.jpg")
+    center / cover no-repeat;
+  color: #ffffff;
+}
+
+.hero-inner {
+  padding: 70px 0;
+  max-width: 680px;
+}
+
+.hero-tag {
+  display: inline-block;
+  background: var(--honey);
+  color: var(--dark);
+  font-weight: 800;
+  padding: 5px 14px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  font-size: clamp(2.2rem, 5vw, 4rem);
+  line-height: 1.1;
+  margin: 16px 0;
+}
+
+.hero-text {
+  font-size: 1.1rem;
+  color: #f8e7c6;
+  margin-bottom: 24px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-block;
+  padding: 12px 22px;
+  border-radius: 999px;
+  font-weight: 700;
+  border: 2px solid transparent;
+  transition: 0.2s;
+  cursor: pointer;
+  font: inherit;
+}
+
+.btn-primary {
+  width: 150px;
+  background: var(--primary);
+  color: var(--white);
+}
+.btn-secondary {
+  background: var(--secondary);
+  color: var(--white);
+}
+.btn-contact {
+  background: var(--secondary);
+  color: var(--white);
+ transform: rotate(20);
+}
+.btn-contact:hover {
+  background-color: #72d58e;
+  color: darkblue;
+ transform: translateY(-4px);
+}
+.btn-primary:hover {
+  background: #f0b42a;
+  transform: translateY(-4px);
+}
+.btn-secondary:hover {
+  background: #f0b42a;
+  transform: translateY(-4px);
+}
+
+.btn-outline {
+  border-color: #ffffff;
+  color: #ffffff;
+}
+
+.btn-outline:hover {
+  background: #ffffff;
+  color: var(--dark);
+}
+
+.btn-light {
+  background: #ffffff;
+  color: var(--dark);
+}
+
+.btn-light:hover {
+  background: #fff3d6;
+}
+
+/* ---------- Info Strip ---------- */
+.info-strip {
+  background: var(--honey);
+  color: var(--dark);
+}
+
+.info-strip-inner {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  padding: 16px 0;
+  text-align: center;
+  font-weight: 700;
+}
+
+.info-item span {
+  margin-right: 6px;
+}
+
+/* ---------- Sections ---------- */
+.section {
+  padding: 70px 0;
+}
+
+.section-alt {
+  background: #fff6e0;
+}
+
+.section-title {
+  font-size: clamp(1.8rem, 3vw, 2.4rem);
+  text-align: center;
+}
+
+.section-subtitle {
+  text-align: center;
+  color: var(--muted);
+  max-width: 700px;
+  margin: 8px auto 32px;
+}
+
+/* ---------- Split Layout ---------- */
+.split {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.split h2 {
+  font-size: clamp(1.7rem, 3vw, 2.4rem);
+  margin-bottom: 14px;
+}
+
+.split p {
+  margin-bottom: 14px;
+  color: var(--muted);
+}
+
+.split img {
+  border-radius: 22px;
+  box-shadow: var(--shadow);
+}
+
+.tick-list {
+  margin: 18px 0 24px;
+  display: grid;
+  gap: 8px;
+}
+
+.tick-list li::before {
+  content: "✓";
+  color: var(--honey-dark);
+  font-weight: 900;
+  margin-right: 10px;
+}
+
+/* ---------- Cards & Grid ---------- */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  transition: 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+.card img {
+  height: 210px;
+  width: 100%;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 20px;
+}
+
+.card-body h3 {
+  margin-bottom: 8px;
+}
+
+.card-body p {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.price {
+  margin-top: 12px;
+  font-weight: 800;
+  color: var(--honey-dark);
+  font-size: 1.05rem;
+}
+
+.center-text {
+  text-align: center;
+  margin-top: 30px;
+}
+
+/* ---------- Features ---------- */
+.feature {
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 26px;
+  text-align: center;
+}
+
+.feature-icon {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.feature h3 {
+  margin-bottom: 8px;
+}
+
+.feature p {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+/* ---------- CTA Band ---------- */
+.cta-band {
+  background:
+    linear-gradient(90deg, rgba(47, 36, 18, 0.9), rgba(47, 36, 18, 0.75)),
+    url("https://images.unsplash.com/photo-1558642452-9d2a7deb7f62?auto=format&fit=crop&w=1400&q=80")
+    center / cover no-repeat;
+  color: #ffffff;
+  padding: 58px 0;
+  text-align: center;
+}
+
+.cta-inner h2 {
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  margin-bottom: 10px;
+}
+
+.cta-inner p {
+  color: #f8e7c6;
+  margin-bottom: 22px;
+}
+
+/* ---------- Page Banner ---------- */
+.page-banner {
+  background:
+    linear-gradient(90deg, rgba(47, 36, 18, 0.9), rgba(47, 36, 18, 0.55)),
+    url("images/market-honey.jpg")
+    center / cover no-repeat;
+  color: #ffffff;
+  padding: 70px 0;
+  text-align: center;
+}
+
+.page-banner h1 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  margin-bottom: 10px;
+}
+
+.page-banner p {
+  color: #f8e7c6;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* ---------- Gallery ---------- */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.gallery-item {
+  background: #ffffff;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+}
+
+.gallery-item img {
+  height: 240px;
+  width: 100%;
+  object-fit: cover;
+}
+
+.gallery-item p {
+  padding: 12px 16px;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+/* ---------- Contact ---------- */
+.contact-grid {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 32px;
+}
+
+.contact-card {
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 28px;
+  box-shadow: var(--shadow);
+}
+
+.contact-card h2 {
+  margin-bottom: 16px;
+}
+
+.contact-card p {
+  margin-bottom: 10px;
+  color: var(--muted);
+}
+
+.contact-card strong {
+  color: var(--dark);
+}
+
+.form-group {
+  margin-bottom: 16px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #d9c9b4;
+  border-radius: 12px;
+  font: inherit;
+  background: #fffdf8;
+}
+
+.form-group textarea {
+  min-height: 130px;
+  resize: vertical;
+}
+
+/* ---------- Footer ---------- */
+.site-footer {
+  background: var(--dark);
+  color: #f8e7c6;
+  padding-top: 50px;
+}
+
+.footer-grid {
+  display: grid;
+  /* grid-template-columns: 1.3fr 0.8fr 0.9fr; */
+  gap: 30px;
+  padding-bottom: 30px;
+}
+
+.footer-grid h3 {
+  color: #ffffff;
+  margin-bottom: 12px;
+}
+
+.footer-grid p {
+  color: #d8c6aa;
+  margin-bottom: 8px;
+}
+
+
+.student-info {
+  border: 1px solid rgba(255, 255, 255, 0.15);
+ 
+  padding: 18px 0;
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+  justify-content: center;
+  text-align: center;
+}
+
+.student-info p {
+  color: #f8e7c6;
+}
+
+.footer-bottom {
+  text-align: center;
+  padding: 18px 0;
+  color: #bfae94;
+  font-size: 0.9rem;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 900px) {
+  .split,
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .grid,
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .info-strip-inner {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 620px) {
+  .header-inner {
+    flex-direction: column;
+  }
+
+  .main-nav ul {
+    justify-content: center;
+  }
+
+
+
+  .grid,
+  .gallery-grid,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .info-strip-inner {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    min-height: 500px;
+  }
+
+
+}
+  .student-info {
+    flex-direction: column;
+    gap: 6px;
+  }
+.notice{
+    background-color: #d9c9b4;
+       border-radius: 10px;
+}
+
+.notice p{
+    display: flex;
+ 
+    padding: 15px;
+ 
+font-family: Georgia, 'Times New Roman', Times, serif;
+color: brown;
+font-size: 16px;
+}
+
+.notice p strong{
+    color: #f00808;
+}
+.student-name{
+  color: #d1923f;
+}
+.con-info{
+  color: orange;
+}
+.info{
+padding-right: 15px;
+ 
+}
